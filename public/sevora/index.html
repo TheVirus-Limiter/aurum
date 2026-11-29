@@ -122,6 +122,9 @@
     .hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; }
     @media (max-width:900px){ .hero-grid { grid-template-columns:1fr; gap:20px; } }
     .hero-cta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:32px; }
+    .hero-price a { color:var(--ink); text-decoration:none; border-bottom:1px solid rgba(176,122,30,.55); padding-bottom:1px; }
+    .hero-price a:hover { color:var(--rust); }
+    .hero-price { margin-top:18px; font-family:'DM Mono', monospace; font-size:.78rem; letter-spacing:.04em; color:var(--tan); }
     .price-chip {
       display:inline-flex; align-items:center; gap:8px; font-family:'DM Mono', monospace;
       font-size:.92rem; color:var(--ink); background:rgba(176,122,30,.1);
@@ -303,18 +306,18 @@
 
     /* playable game */
     .game-section { padding-top:0; }
-    .game-frame { position:relative; max-width:960px; margin:44px auto 0; aspect-ratio:4/3; border-radius:22px; overflow:hidden; background:#14100c; border:1px solid rgba(51,36,26,.5); box-shadow:0 40px 90px -40px rgba(43,29,19,.75), inset 0 0 0 6px #241a12; }
+    .game-frame { position:relative; max-width:720px; margin:40px auto 0; aspect-ratio:630/500; transition:max-width .5s var(--ease); border-radius:22px; overflow:hidden; background:#14100c; border:1px solid rgba(51,36,26,.5); box-shadow:0 40px 90px -40px rgba(43,29,19,.75), inset 0 0 0 6px #241a12; }
+    .game-frame.playing { max-width:960px; aspect-ratio:4/3; }
     .game-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
     .game-poster { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0; cursor:pointer; border:0; width:100%; color:#f4ead9; background:#14100c; font:inherit; }
     .game-poster img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; image-rendering:pixelated; transition:transform .6s var(--ease), filter .6s var(--ease); }
     .game-poster::after { content:""; position:absolute; inset:0; background:rgba(20,16,12,.18); transition:background .4s var(--ease); }
     .game-poster:hover::after { background:rgba(20,16,12,.05); }
     .game-poster:hover img { transform:scale(1.025); filter:brightness(1.06); }
-    .game-play { position:relative; z-index:1; display:inline-flex; align-items:center; gap:.6rem; font-family:Archivo, sans-serif; font-weight:700; font-size:.95rem; padding:.85rem 1.4rem .85rem 1.15rem; border-radius:999px; transform:translateY(-6%); background:#3fd07a; color:#0f1a12; box-shadow:0 18px 40px -18px rgba(63,208,122,.8); transition:transform .25s var(--ease), background .25s var(--ease); }
-    .game-poster:hover .game-play { transform:translateY(calc(-6% - 2px)); background:#56e08d; }
-    .game-play svg { width:18px; height:18px; }
-    .game-meta { position:absolute; z-index:1; top:16px; right:16px; font-family:'DM Mono', monospace; font-size:.7rem; letter-spacing:.06em; color:#f4ead9; text-transform:uppercase; background:rgba(20,16,12,.72); padding:.35rem .7rem; border-radius:999px; }
-    .game-bar { max-width:960px; margin:14px auto 0; display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:space-between; align-items:center; font-size:.9rem; color:var(--soft); }
+    .game-play { position:relative; z-index:1; display:inline-flex; align-items:center; gap:.7rem; font-family:'DM Mono', monospace; font-weight:500; font-size:.9rem; letter-spacing:.22em; text-transform:uppercase; padding:.8rem 1.25rem .8rem 1.1rem; color:#f4ead9; background:rgba(20,16,12,.82); border:2px solid #f4ead9; border-radius:3px; box-shadow:4px 4px 0 rgba(20,16,12,.55); transition:background .2s, color .2s, transform .2s, box-shadow .2s; }
+    .game-poster:hover .game-play, .game-poster:focus-visible .game-play { background:#f4ead9; color:#14100c; transform:translate(-2px,-2px); box-shadow:6px 6px 0 rgba(20,16,12,.55); }
+    .game-play svg { width:12px; height:12px; }
+    .game-bar { max-width:720px; margin:14px auto 0; display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:space-between; align-items:center; font-size:.9rem; color:var(--soft); }
     .game-bar a { color:var(--ink); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(176,122,30,.5); }
     .game-bar a:hover { color:var(--rust); }
     .game-fs { background:none; border:1px solid var(--line-strong); border-radius:999px; padding:.4rem .9rem; font:600 .82rem Inter, sans-serif; color:var(--ink); cursor:pointer; }
@@ -327,7 +330,7 @@
     .mech .k { font-family:'DM Mono', monospace; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
     .mech h3 { font-size:1.1rem; margin:8px 0 6px; }
     .mech p { font-size:.93rem; }
-    @media (max-width:720px){ .game-frame { aspect-ratio:630/500; } .game-meta { display:none; } }
+    
 
     /* footer */
     footer { padding:56px 0 40px; border-top:1px solid var(--line); }
@@ -356,8 +359,8 @@
       <div class="nav-links">
         <a href="#how">How it works</a>
         <a href="#video" class="nav-show-sm">Watch</a>
-        <a href="#play">Play</a>
         <a href="#problem">The problem</a>
+        <a href="#play">Play</a>
         <a href="#pricing">Pricing</a>
         <a href="#join" class="nav-cta">Get updates</a>
       </div>
@@ -385,8 +388,8 @@
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
               Watch the overview
             </a>
-            <span class="price-chip">Targeting $49 per probe</span>
           </div>
+          <p class="hero-price" data-reveal style="--d:.22s">Target price $49 per probe <span aria-hidden="true">&middot;</span> <a href="#play">Play the game &darr;</a></p>
         </div>
 
         <div class="hero-art" data-reveal style="--d:.15s">
@@ -414,56 +417,6 @@
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- PLAYABLE GAME -->
-    <section id="play" class="game-section">
-      <div class="wrap">
-        <div class="sec-head center" data-reveal>
-          <p class="eyebrow">Play the problem</p>
-          <h2>SEVORA: Harvest Ops</h2>
-          <p>Run a grain cooperative with a handful of SEVORA probes and three seasons to survive. Rot spreads where you cannot see it, so every probe you place is a decision.</p>
-        </div>
-
-        <div class="game-frame" id="gameFrame" data-reveal>
-          <button type="button" class="game-poster" id="gamePoster" aria-label="Play SEVORA: Harvest Ops in your browser">
-            <img src="game-cover.png" alt="Pixel art of a grain cooperative at dusk, with SEVORA probes in grain sacks and mould spreading through the unwatched ones." width="630" height="500" loading="lazy" />
-            <span class="game-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> <span id="gamePlayLabel">Play in your browser</span></span>
-            <span class="game-meta">Strategy sim &middot; three seasons &middot; no install</span>
-          </button>
-        </div>
-
-        <div class="game-bar" data-reveal>
-          <span>Best on a computer with a mouse. Daily seed challenge and endless mode inside.</span>
-          <span style="display:flex; gap:14px; align-items:center">
-            <button type="button" class="game-fs" id="gameFs" hidden>Fullscreen</button>
-            <a href="https://rehanraj.itch.io/sevora" target="_blank" rel="noopener">Open on itch.io &#8599;</a>
-          </span>
-        </div>
-
-        <div class="mechanics">
-          <div class="mech" data-reveal>
-            <div class="k">01 &middot; Triage</div>
-            <h3>Place your probes</h3>
-            <p>You cannot watch every bin. Read the harvest intake and put sensors where the grain is wettest.</p>
-          </div>
-          <div class="mech" data-reveal style="--d:.06s">
-            <div class="k">02 &middot; Respond</div>
-            <h3>Act on the alert</h3>
-            <p>Dry, aerate, or seal when the SMS feed warns you. Seal before drying and you trap the rot inside.</p>
-          </div>
-          <div class="mech" data-reveal style="--d:.12s">
-            <div class="k">03 &middot; Hold</div>
-            <h3>Time the market</h3>
-            <p>Grain is cheap at harvest and nearly doubles by the lean season, if it survives the wait.</p>
-          </div>
-          <div class="mech" data-reveal style="--d:.18s">
-            <div class="k">04 &middot; Protect</div>
-            <h3>Beat the toxin</h3>
-            <p>Neglected grain turns to aflatoxin and sells for scraps. Your score is the grain your sensors saved.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -613,6 +566,55 @@
       </div>
     </section>
 
+    <!-- PLAYABLE GAME -->
+    <section id="play" class="game-section">
+      <div class="wrap">
+        <div class="sec-head center" data-reveal>
+          <p class="eyebrow">Play the problem</p>
+          <h2>SEVORA: Harvest Ops</h2>
+          <p>Run a grain cooperative with a handful of SEVORA probes and three seasons to survive. Rot spreads where you cannot see it, so every probe you place is a decision.</p>
+        </div>
+
+        <div class="game-frame" id="gameFrame" data-reveal>
+          <button type="button" class="game-poster" id="gamePoster" aria-label="Play SEVORA: Harvest Ops in your browser">
+            <img src="game-cover.png" alt="Pixel art of a grain cooperative at dusk, with SEVORA probes in grain sacks and mould spreading through the unwatched ones." width="630" height="500" loading="lazy" />
+            <span class="game-play"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 1h2v1h2v1h2v1h2v2H8v1H6v1H4v1H2z"/></svg> <span id="gamePlayLabel">Play</span></span>
+          </button>
+        </div>
+
+        <div class="game-bar" data-reveal>
+          <span>Best on a computer with a mouse. Daily seed challenge and endless mode inside.</span>
+          <span style="display:flex; gap:14px; align-items:center">
+            <button type="button" class="game-fs" id="gameFs" hidden>Fullscreen</button>
+            <a href="https://rehanraj.itch.io/sevora" target="_blank" rel="noopener">Open on itch.io &#8599;</a>
+          </span>
+        </div>
+
+        <div class="mechanics">
+          <div class="mech" data-reveal>
+            <div class="k">01 &middot; Triage</div>
+            <h3>Place your probes</h3>
+            <p>You cannot watch every bin. Read the harvest intake and put sensors where the grain is wettest.</p>
+          </div>
+          <div class="mech" data-reveal style="--d:.06s">
+            <div class="k">02 &middot; Respond</div>
+            <h3>Act on the alert</h3>
+            <p>Dry, aerate, or seal when the SMS feed warns you. Seal before drying and you trap the rot inside.</p>
+          </div>
+          <div class="mech" data-reveal style="--d:.12s">
+            <div class="k">03 &middot; Hold</div>
+            <h3>Time the market</h3>
+            <p>Grain is cheap at harvest and nearly doubles by the lean season, if it survives the wait.</p>
+          </div>
+          <div class="mech" data-reveal style="--d:.18s">
+            <div class="k">04 &middot; Protect</div>
+            <h3>Beat the toxin</h3>
+            <p>Neglected grain turns to aflatoxin and sells for scraps. Your score is the grain your sensors saved.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- PRICING -->
     <section id="pricing">
       <div class="wrap">
@@ -685,7 +687,7 @@
       var small = window.matchMedia('(max-width:720px)');
       var label = document.getElementById('gamePlayLabel');
       var sync = function(){
-        var t = small.matches ? 'Play on itch.io' : 'Play in your browser';
+        var t = small.matches ? 'Play on itch.io' : 'Play';
         if (label) label.textContent = t;
         poster.setAttribute('aria-label', small.matches ? 'Play SEVORA: Harvest Ops on itch.io, opens in a new tab' : 'Play SEVORA: Harvest Ops in your browser');
       };
@@ -697,6 +699,7 @@
         f.title = 'SEVORA: Harvest Ops';
         f.setAttribute('allow', 'autoplay; fullscreen; gamepad');
         f.setAttribute('allowfullscreen', '');
+        frame.classList.add('playing');
         frame.innerHTML = '';
         frame.appendChild(f);
         if (fs && frame.requestFullscreen) fs.hidden = false;
