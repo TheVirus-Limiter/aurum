@@ -97,7 +97,8 @@ const orgJsonLd = {
         "@id": "https://rehanraj.com/#person"
       },
       "sameAs": [
-        "https://www.instagram.com/lumorasleep"
+        "https://www.instagram.com/lumorasleep",
+        "https://www.linkedin.com/company/lumorasleep"
       ]
     },
     {
@@ -111,7 +112,8 @@ const orgJsonLd = {
         "https://rehanraj.com/",
         "https://www.linkedin.com/in/rehanraj/",
         "https://github.com/TheVirus-Limiter",
-        "https://www.crunchbase.com/person/rehan-raj"
+        "https://www.crunchbase.com/person/rehan-raj",
+"https://www.wikidata.org/wiki/Q142541129"
       ]
     },
     {
