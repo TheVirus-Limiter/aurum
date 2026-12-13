@@ -22,6 +22,56 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://uselumora.co/og/og-sevora.png" />
 
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://uselumora.co/#organization",
+        "name": "Lumora Sleep",
+        "url": "https://uselumora.co/",
+        "logo": "https://uselumora.co/images/lumora-logo.png",
+        "description": "A sleep mask in development that aims to wake the wearer during lighter sleep.",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "San Antonio, Texas"
+        },
+        "founder": {
+          "@id": "https://rehanraj.com/#person"
+        },
+        "sameAs": [
+          "https://www.instagram.com/lumorasleep"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://rehanraj.com/#person",
+        "name": "Rehan Raj",
+        "url": "https://rehanraj.com/",
+        "image": "https://rehanraj.com/assets/rehan-raj.jpg",
+        "jobTitle": "Founder and CEO",
+        "sameAs": [
+          "https://rehanraj.com/",
+          "https://www.linkedin.com/in/rehanraj/",
+          "https://github.com/TheVirus-Limiter",
+          "https://www.crunchbase.com/person/rehan-raj"
+        ]
+      },
+      {
+        "@type": "Product",
+        "@id": "https://uselumora.co/sevora/#product",
+        "name": "SEVORA",
+        "description": "A grain-storage probe in development that aims to warn farmers before their grain spoils.",
+        "manufacturer": {
+          "@id": "https://uselumora.co/#organization"
+        }
+      }
+    ]
+  }
+  </script>
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -687,6 +737,7 @@
       </div>
       <div class="foot-meta">
         <div>Protect every harvest.</div>
+        <div style="margin-top:8px">Founded by <a class="link-gold" href="https://rehanraj.com/">Rehan Raj</a></div>
         <div style="margin-top:8px"><a class="link-gold" href="https://uselumora.co" target="_blank" rel="noopener">A Lumora project &#8599;</a></div>
         <div style="margin-top:8px">© 2026 SEVORA</div>
         <div class="foot-src">

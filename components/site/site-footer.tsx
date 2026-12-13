@@ -92,7 +92,13 @@ export default function SiteFooter() {
         <div className="mt-14 hairline" />
 
         <div className="mt-6 flex flex-col items-center justify-between gap-3 text-xs text-faint sm:flex-row">
-          <p>© {year} Lumora Sleep. All rights reserved.</p>
+          <p>
+            © {year} Lumora Sleep. All rights reserved. Founded by{" "}
+            <a href="https://rehanraj.com/" className="link-quiet hover:text-mist">
+              Rehan Raj
+            </a>
+            .
+          </p>
           <p className="tracking-wide">Designed for the deepest sleep of your life.</p>
         </div>
 

@@ -85,16 +85,34 @@ const orgJsonLd = {
     {
       "@type": "Organization",
       "@id": "https://uselumora.co/#organization",
-      name: "Lumora Sleep",
-      url: "https://uselumora.co",
-      logo: "https://uselumora.co/images/lumora-logo.png",
-      email: "hello@uselumora.co",
-      description:
-        "Lumora Sleep is developing a sleep mask designed to use motion and temperature sensing to wake the wearer during lighter sleep within a chosen window. The product is a prototype in development and is not for sale.",
-      sameAs: [
-        "https://www.instagram.com/lumorasleep",
-        "https://www.linkedin.com/company/lumorasleep",
-      ],
+      "name": "Lumora Sleep",
+      "url": "https://uselumora.co/",
+      "logo": "https://uselumora.co/images/lumora-logo.png",
+      "description": "A sleep mask in development that aims to wake the wearer during lighter sleep.",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "San Antonio, Texas"
+      },
+      "founder": {
+        "@id": "https://rehanraj.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/lumorasleep"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rehanraj.com/#person",
+      "name": "Rehan Raj",
+      "url": "https://rehanraj.com/",
+      "image": "https://rehanraj.com/assets/rehan-raj.jpg",
+      "jobTitle": "Founder and CEO",
+      "sameAs": [
+        "https://rehanraj.com/",
+        "https://www.linkedin.com/in/rehanraj/",
+        "https://github.com/TheVirus-Limiter",
+        "https://www.crunchbase.com/person/rehan-raj"
+      ]
     },
     {
       "@type": "WebSite",
