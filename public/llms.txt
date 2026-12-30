@@ -1,6 +1,6 @@
 # Lumora Sleep
 
-> Lumora is a sleep mask in development, now built by one of its co-founders. The design goal is to use motion and temperature readings from a small pod in the mask to wake the wearer during lighter sleep, inside a window they choose, with gradually brightening light. Prototype today: a bench pod with a motion sensor, a temperature sensor, a warm LED, and Bluetooth. The wake window has not been tested yet; that is the next milestone. Nothing is for sale. We're planning two models, Lumora Essence at $89 and Lumora Max at $249. Max is the planned flagship: everything in Essence, plus premium materials and built-in massage.
+> Lumora is a sleep mask in development, now built by one of its co-founders. The design goal is to use motion and temperature readings from a small pod in the mask to wake the wearer during lighter sleep, inside a window they choose, with gradually brightening light. Prototype today: a bench pod with a motion sensor, a temperature sensor, a warm LED, and Bluetooth. The wake window has not been tested yet; that is the next milestone. Nothing is for sale. We're planning two models, Lumora Essence at $89 and Lumora Max at $249. Max is the planned flagship: the same sensing, smart wake window, sunrise light, and cooling insert as Essence, plus premium materials and built-in massage. The washable design applies to Essence only.
 
 The single action on the site is joining the waitlist for launch updates at https://uselumora.co/waitlist. There is no checkout, reservation, or deposit.
 

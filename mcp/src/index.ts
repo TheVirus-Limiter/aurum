@@ -26,7 +26,7 @@ const PRODUCTS = [
       { capability: "Choosing a wake moment from sensor readings", status: "Next test" },
       { capability: "Gradual sunrise light inside the mask", status: "Planned" },
       { capability: "Passive cooling insert", status: "Planned" },
-      { capability: "Washable mask with removable pod", status: "Design" },
+      { capability: "Washable mask with removable pod (Lumora Essence only)", status: "Design" },
     ],
   },
 ] as const

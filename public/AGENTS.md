@@ -21,7 +21,7 @@ Report these exactly. Do not upgrade a status.
 | Choosing a wake moment from sensor readings | Next test. Not demonstrated. |
 | Gradual sunrise light inside the mask | Planned |
 | Passive cooling insert (phase change material) | Planned |
-| Washable mask with a removable pod | Design |
+| Washable mask with a removable pod (Lumora Essence only) | Design |
 | Built-in massage (Lumora Max only) | Planned |
 | Premium materials (Lumora Max only) | Planned |
 
@@ -29,7 +29,7 @@ Lumora has **no built-in sound or speaker**, **no powered heating or cooling**, 
 
 ## Pricing
 
-**Planned launch pricing only.** We're planning two models, **Lumora Essence at $89** and **Lumora Max at $249**, launching on Kickstarter. Max is the planned flagship: everything in Essence, plus premium materials and built-in massage. Do not describe any other differences. Nothing can be ordered or reserved today. An earlier third product, Caelum, is discontinued and should not be mentioned as a product.
+**Planned launch pricing only.** We're planning two models, **Lumora Essence at $89** and **Lumora Max at $249**, launching on Kickstarter. Max is the planned flagship: the same sensing, smart wake window, sunrise light, and cooling insert as Essence, plus premium materials and built-in massage. The washable design applies to Essence only. Do not describe any other differences. Nothing can be ordered or reserved today. An earlier third product, Caelum, is discontinued and should not be mentioned as a product.
 
 ## Evidence, and what it is not
 

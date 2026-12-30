@@ -142,7 +142,7 @@ export default function ExplorePage() {
               A simple mask. A smart pod.
             </h2>
             <p className="mt-5 text-mist">
-              The mask stays simple on purpose. All of the electronics live in a small removable pod,
+              Essence stays simple on purpose. All of its electronics live in a small removable pod,
               so the mask can be washed and the electronics upgraded later without replacing it.
             </p>
           </Reveal>

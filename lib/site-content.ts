@@ -109,15 +109,18 @@ export const products: Product[] = [
     key: "max",
     name: "Lumora Max",
     tag: "The flagship",
-    tagline: "Everything in Essence, taken further.",
+    tagline: "The Essence idea, taken further.",
     price: "$249",
     icon: "gem",
     description:
-      "Our flagship. Lumora Max is planned with everything in Essence, plus premium materials and massage built into the mask.",
+      "Our flagship. Lumora Max is planned with the same sensing, smart wake, and sunrise as Essence, plus premium materials and massage built into the mask.",
     features: [
-      { text: "Everything in Essence", status: "Planned" },
       { text: "Built-in massage", status: "Planned" },
       { text: "Premium materials", status: "Planned" },
+      { text: "Motion and temperature sensing", status: "Planned" },
+      { text: "Smart wake window", status: "Planned" },
+      { text: "Gradual sunrise light", status: "Planned" },
+      { text: "Passive cooling insert", status: "Planned" },
     ],
     image: "/images/products/lumoramax.png",
     model: "/models/LumoraMax.glb",
@@ -182,12 +185,12 @@ export const pillars: {
 export const architecture: { title: string; body: string; icon: IconKey }[] = [
   {
     title: "The mask stays simple",
-    body: "Washable fabric, a passive cooling insert, and a pocket for the pod. Nothing precious, nothing you have to baby.",
+    body: "On Essence, that means washable fabric, a passive cooling insert, and a pocket for the pod. Nothing precious, nothing you have to baby.",
     icon: "moon",
   },
   {
     title: "The pod holds the electronics",
-    body: "All of the sensing lives in a small removable pod. Take it out before washing, and upgrade it later without replacing the mask.",
+    body: "All of the sensing lives in a small removable pod. On Essence, take it out before washing, and upgrade it later without replacing the mask.",
     icon: "sensor",
   },
 ]
@@ -224,7 +227,7 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "What is the difference between Essence and Max?",
     answer:
-      "Lumora Essence, planned at $89, is the core mask: sensing, a smart wake window, and a gradual sunrise. Lumora Max, planned at $249, is the flagship. It is planned with everything in Essence, plus premium materials and built-in massage.",
+      "Lumora Essence, planned at $89, is the core mask: sensing, a smart wake window, and a gradual sunrise. Lumora Max, planned at $249, is the flagship. It is planned with the same sensing, wake window, and sunrise, plus premium materials and built-in massage.",
   },
   {
     question: "How is this different from Oura or a sleep tracker?",
@@ -244,7 +247,7 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "Can I wash it?",
     answer:
-      "Yes. The pod lifts out of its pocket and the fabric mask goes in the wash. Keeping the electronics in a removable pod also means they can be upgraded later without replacing the mask.",
+      "Lumora Essence is designed to be washable. The pod lifts out of its pocket and the fabric mask goes in the wash. Keeping the electronics in a removable pod also means they can be upgraded later without replacing the mask.",
   },
   {
     question: "When can I get one?",

@@ -460,7 +460,7 @@ If you find you keep skipping the careful routine, that is useful information. I
 
 Silk rewards care but demands it, and that tradeoff is worth knowing before you buy. If handwashing and air drying sound like more effort than you want, a contoured mask with an easy care cover may suit your life better.
 
-That is one reason [Lumora](/explore/) keeps its electronics in a small pod that lifts out of a pocket, so the fabric can be washed without working around anything delicate. A mask should be easy to keep clean, because the version you actually keep clean is the one that stays pleasant to wear night after night.`,
+That is one reason [Lumora Essence](/explore/) is designed to keep its electronics in a small pod that lifts out of a pocket, so the fabric can be washed without working around anything delicate. A mask should be easy to keep clean, because the version you actually keep clean is the one that stays pleasant to wear night after night.`,
   },
   {
     slug: "sleep-masks-for-side-sleepers-what-to-look-for",

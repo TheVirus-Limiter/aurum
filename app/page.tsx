@@ -110,7 +110,7 @@ export default function Home() {
                 A simple mask. A smart pod.
               </h3>
               <p className="mt-5 text-mist">
-                The mask stays simple on purpose, so the part that has to survive a washing machine is
+                Essence stays simple on purpose, so the part that has to survive a washing machine is
                 the part with nothing in it.
               </p>
             </Reveal>
