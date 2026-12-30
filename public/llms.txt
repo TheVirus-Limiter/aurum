@@ -6,7 +6,7 @@ The single action on the site is joining the waitlist for launch updates at http
 
 ## Product
 
-- [Lumora](https://uselumora.co/explore): One sleep mask, in development. Built: motion and temperature sensors and a warm LED on a bench prototype pod. Next test: whether those readings can guide wake timing. Planned: a gradual sunrise inside the mask and a passive cooling insert. No built-in sound and no powered heating or cooling. The 3D model on the site is a design render.
+- [Lumora](https://uselumora.co/explore): A sleep mask in development, planned in two models. Built: motion and temperature sensors and a warm LED on a bench prototype pod. Next test: whether those readings can guide wake timing. Planned: a gradual sunrise inside the mask and a passive cooling insert. No built-in sound and no powered heating or cooling. The 3D model on the site is a design render.
 
 ## Site
 
