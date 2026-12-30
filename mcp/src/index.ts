@@ -15,7 +15,7 @@ const PRODUCTS = [
     stage: "In development. Not for sale.",
     planned_models: [
       { name: "Lumora Essence", planned_price_usd: 89 },
-      { name: "Lumora Max", planned_price_usd: 249 },
+      { name: "Lumora Max", planned_price_usd: 249, planned_extras: ["Premium materials", "Built-in massage"] },
     ],
     type: "Sleep mask",
     description:

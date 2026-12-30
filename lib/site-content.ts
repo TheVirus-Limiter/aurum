@@ -50,7 +50,6 @@ export const SITE = {
 
   // Planned launch pricing. Nothing is for sale yet.
   priceLine: "We're planning two models at $89 and $249.",
-  modelPrices: "$89 / $249",
 
   tractionStudyUrl: "/downloads/LumoraCustomerDiscovery.pdf",
   heroImage: "/images/products/lumorahero.png",
@@ -72,12 +71,11 @@ export type IconKey =
 export type Status = "Built" | "Next test" | "Planned" | "Design"
 
 export type Product = {
-  key: "lumora"
+  key: "essence" | "max"
   name: string
   tag: string
   tagline: string
   price: string
-  priceNote: string
   icon: IconKey
   description: string
   features: { text: string; status: Status }[]
@@ -89,12 +87,11 @@ export type Product = {
 /** Lumora, in development, planned in two models. Prices are planned, not a live offer. */
 export const products: Product[] = [
   {
-    key: "lumora",
-    name: "Lumora",
-    tag: "Coming to Kickstarter",
+    key: "essence",
+    name: "Lumora Essence",
+    tag: "The essential mask",
     tagline: "Wake in your lightest sleep, inside a window you choose.",
-    price: SITE.modelPrices,
-    priceNote: "Lumora Essence at $89. Lumora Max at $249. Planned pricing.",
+    price: "$89",
     icon: "moon",
     description:
       "A blackout sleep mask with a small removable sensor pod. It follows your movement and temperature through the night, then wakes you with a slow, warm sunrise at a lighter moment in your window, instead of an alarm.",
@@ -107,6 +104,24 @@ export const products: Product[] = [
     ],
     image: "/images/products/lumoraessence.png",
     model: "/models/LumoraEssence.glb",
+  },
+  {
+    key: "max",
+    name: "Lumora Max",
+    tag: "The flagship",
+    tagline: "Everything in Essence, taken further.",
+    price: "$249",
+    icon: "gem",
+    description:
+      "Our flagship. Lumora Max is planned with everything in Essence, plus premium materials and massage built into the mask.",
+    features: [
+      { text: "Everything in Essence", status: "Planned" },
+      { text: "Built-in massage", status: "Planned" },
+      { text: "Premium materials", status: "Planned" },
+    ],
+    image: "/images/products/lumoramax.png",
+    model: "/models/LumoraMax.glb",
+    flagship: true,
   },
 ]
 
@@ -205,6 +220,11 @@ export const faqs: { question: string; answer: string }[] = [
     question: "What is Lumora?",
     answer:
       "Lumora is a sleep mask designed to act on your sleep, not just measure it. A small pod in the mask follows your movement and temperature through the night, and wakes you with a gradual warm light at a lighter moment inside the window you choose. It is currently in prototype.",
+  },
+  {
+    question: "What is the difference between Essence and Max?",
+    answer:
+      "Lumora Essence, planned at $89, is the core mask: sensing, a smart wake window, and a gradual sunrise. Lumora Max, planned at $249, is the flagship. It is planned with everything in Essence, plus premium materials and built-in massage.",
   },
   {
     question: "How is this different from Oura or a sleep tracker?",

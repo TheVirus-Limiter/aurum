@@ -35,7 +35,7 @@ function ProductCard({ product }: { product: Product }) {
           {product.tag}
         </span>
         <span className="text-right">
-          <span className="block text-[10px] uppercase tracking-[0.14em] text-faint">Two models</span>
+          <span className="block text-[10px] uppercase tracking-[0.14em] text-faint">Planned price</span>
           <span className="font-display text-lg text-ink">{product.price}</span>
         </span>
       </div>
@@ -43,7 +43,6 @@ function ProductCard({ product }: { product: Product }) {
       <h3 className="font-display mt-3 text-2xl font-light text-ink">{product.name}</h3>
       <p className="mt-1 text-sm italic text-iris-soft/80">{product.tagline}</p>
       <p className="mt-4 text-sm leading-relaxed text-mist">{product.description}</p>
-      <p className="mt-3 text-xs text-faint">{product.priceNote}</p>
 
       <ul className="mt-5 space-y-2.5 border-t border-ink/10 pt-5">
         {product.features.map((f) => (
@@ -73,7 +72,7 @@ export default function CollectionGallery() {
           </p>
         </Reveal>
 
-        <Stagger className="mx-auto mt-16 grid max-w-2xl items-stretch gap-6">
+        <Stagger className="mx-auto mt-16 grid max-w-5xl items-stretch gap-6 md:grid-cols-2">
           {products.map((p) => (
             <StaggerItem key={p.key} className="h-full">
               <ProductCard product={p} />

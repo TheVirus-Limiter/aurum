@@ -78,9 +78,35 @@ export default function ExplorePage() {
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-mist">
               {product.description}
             </p>
-            <p className="mt-2 text-sm text-faint">{product.priceNote}</p>
+            <p className="mt-6 text-sm text-faint">{SITE.priceLine}</p>
           </Reveal>
         </div>
+      </section>
+
+      {/* the two models */}
+      <section className="px-5 pb-24 sm:px-8 sm:pb-32">
+        <Stagger className="mx-auto grid max-w-7xl gap-5 md:grid-cols-2">
+          {products.map((m) => (
+            <StaggerItem
+              key={m.key}
+              className={`rounded-3xl border bg-base-2 p-8 ${m.flagship ? "border-iris/30" : "border-ink/10"}`}
+            >
+              <div className="flex items-baseline justify-between gap-4">
+                <h2 className="font-display text-3xl font-light text-ink">{m.name}</h2>
+                <span className="font-display text-2xl text-ink">{m.price}</span>
+              </div>
+              <p className="mt-1 text-sm italic text-iris-soft/80">{m.tagline}</p>
+              <ul className="mt-6 space-y-2.5 border-t border-ink/10 pt-6">
+                {m.features.map((f) => (
+                  <li key={f.text} className="flex items-center gap-2.5 text-sm text-mist">
+                    <Check className="h-4 w-4 shrink-0 text-iris/70" />
+                    {f.text}
+                  </li>
+                ))}
+              </ul>
+            </StaggerItem>
+          ))}
+        </Stagger>
       </section>
 
       {/* how it works */}

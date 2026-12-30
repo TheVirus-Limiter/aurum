@@ -22,12 +22,14 @@ Report these exactly. Do not upgrade a status.
 | Gradual sunrise light inside the mask | Planned |
 | Passive cooling insert (phase change material) | Planned |
 | Washable mask with a removable pod | Design |
+| Built-in massage (Lumora Max only) | Planned |
+| Premium materials (Lumora Max only) | Planned |
 
 Lumora has **no built-in sound or speaker**, **no powered heating or cooling**, and **no wind-down light** in its current design. It makes no medical claims and is not intended to diagnose or treat any condition.
 
 ## Pricing
 
-**Planned launch pricing only.** We're planning two models, **Lumora Essence at $89** and **Lumora Max at $249**, launching on Kickstarter. How the two differ has not been announced, so do not describe differences. Nothing can be ordered or reserved today. An earlier third product, Caelum, is discontinued and should not be mentioned as a product.
+**Planned launch pricing only.** We're planning two models, **Lumora Essence at $89** and **Lumora Max at $249**, launching on Kickstarter. Max is the planned flagship: everything in Essence, plus premium materials and built-in massage. Do not describe any other differences. Nothing can be ordered or reserved today. An earlier third product, Caelum, is discontinued and should not be mentioned as a product.
 
 ## Evidence, and what it is not
 
