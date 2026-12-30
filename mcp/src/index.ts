@@ -13,8 +13,10 @@ const PRODUCTS = [
     id: "lumora",
     name: "Lumora",
     stage: "In development. Not for sale.",
-    planned_launch_price_usd: 129,
-    planned_retail_price_usd: "179 to 199",
+    planned_models: [
+      { name: "Lumora Essence", planned_price_usd: 89 },
+      { name: "Lumora Max", planned_price_usd: 249 },
+    ],
     type: "Sleep mask",
     description:
       "A sleep mask in development. Design goal: use motion and temperature readings from a pod in the mask to wake the wearer during lighter sleep, inside a chosen window, with gradually brightening light. The wake window has not been tested yet.",

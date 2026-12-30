@@ -10,18 +10,18 @@ import { whyJoin, faqs, SITE } from "@/lib/site-content"
 export const metadata: Metadata = {
   title: "Join the Waitlist",
   description:
-    "Lumora is a sleep mask designed to wake you in your lightest sleep, inside a window you choose. Join the waitlist for Kickstarter launch pricing from $129.",
+    "Lumora is a sleep mask designed to wake you in your lightest sleep, inside a window you choose. We're planning two models at $89 and $249.",
   alternates: { canonical: "/waitlist" },
   openGraph: {
     url: "https://uselumora.co/waitlist",
     title: "Join the Lumora Sleep Waitlist",
-    description: "Be first to know when the Kickstarter opens. Launch pricing from $129.",
+    description: "Be first to know when the Kickstarter opens. Two models planned, at $89 and $249.",
     images: [{ url: "/og/og-waitlist.png", width: 1200, height: 630, alt: "Join the Lumora Sleep waitlist" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Join the Lumora Sleep Waitlist",
-    description: "Be first to know when the Kickstarter opens. Launch pricing from $129.",
+    description: "Be first to know when the Kickstarter opens. Two models planned, at $89 and $249.",
     images: ["/og/og-waitlist.png"],
   },
 }
@@ -84,9 +84,7 @@ export default function WaitlistPage() {
 
             <Reveal delay={0.16} className="mt-6">
               <p className="text-sm text-mist">
-                Launch pricing from{" "}
-                <span className="font-medium text-ink">{SITE.kickstarterPrice}</span>, before retail{" "}
-                {SITE.retailRange}. Joining is free and takes one field.
+                {SITE.priceLine} Joining is free and takes one field.
               </p>
             </Reveal>
           </div>

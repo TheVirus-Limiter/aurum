@@ -49,10 +49,8 @@ export const SITE = {
   showWaitlistCount: false,
 
   // Planned launch pricing. Nothing is for sale yet.
-  kickstarterPrice: "$129",
-  kickstarterRange: "$129 to $149",
-  retailRange: "$179 to $199",
-  pricingLabel: "Launch pricing",
+  priceLine: "We're planning two models at $89 and $249.",
+  modelPrices: "$89 / $249",
 
   tractionStudyUrl: "/downloads/LumoraCustomerDiscovery.pdf",
   heroImage: "/images/products/lumorahero.png",
@@ -88,15 +86,15 @@ export type Product = {
   flagship?: boolean
 }
 
-/** One product, in development. Price is planned launch pricing, not a live offer. */
+/** Lumora, in development, planned in two models. Prices are planned, not a live offer. */
 export const products: Product[] = [
   {
     key: "lumora",
     name: "Lumora",
     tag: "Coming to Kickstarter",
     tagline: "Wake in your lightest sleep, inside a window you choose.",
-    price: SITE.kickstarterPrice,
-    priceNote: `Launching on Kickstarter from ${SITE.kickstarterPrice}. Retail ${SITE.retailRange}.`,
+    price: SITE.modelPrices,
+    priceNote: "Lumora Essence at $89. Lumora Max at $249. Planned pricing.",
     icon: "moon",
     description:
       "A blackout sleep mask with a small removable sensor pod. It follows your movement and temperature through the night, then wakes you with a slow, warm sunrise at a lighter moment in your window, instead of an alarm.",
@@ -231,7 +229,7 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "When can I get one?",
     answer:
-      "Lumora launches on Kickstarter, from $129. Join the waitlist and you will hear the moment the campaign opens.",
+      "Not yet. We're planning two models, Lumora Essence at $89 and Lumora Max at $249. Join the waitlist and you will hear the moment the Kickstarter opens.",
   },
 ]
 
@@ -244,7 +242,7 @@ export const founders: {
 }[] = [
   {
     name: "Rehan Raj",
-    role: "Founder",
+    role: "Co-founder & CEO",
     bio: "Rehan is the founder of Lumora, where he leads product, engineering, and design. A student at Lutheran High School of San Antonio, he has launched startups and apps, trained through Harvard's Ventures Tech program and CS50, and pitched Lumora to a $1,000 win at Geekdom. He also founded The Uplift Project, raising more than $15,000 for families facing blood cancer with Blood Cancer United, and was named a Featured National Designer by Cooper Hewitt, Smithsonian Design Museum.",
     image: "/images/rehan.jpg",
     linkedin: "https://www.linkedin.com/in/rehanraj/",
@@ -261,7 +259,7 @@ export const navLinks: { label: string; href: string }[] = [
 /** Why sign up: launch news. */
 export const whyJoin: { title: string; body: string; icon: IconKey }[] = [
   { title: "First to know", body: "One email the moment the Kickstarter opens, before it fills up.", icon: "sparkles" },
-  { title: "Launch pricing", body: `Kickstarter pricing starts at ${SITE.kickstarterPrice}, below retail of ${SITE.retailRange}.`, icon: "gem" },
+  { title: "Two models", body: `${SITE.priceLine} The list hears pricing news first.`, icon: "gem" },
   { title: "Behind the build", body: "Occasional updates as Lumora moves from prototype to production.", icon: "sensor" },
   { title: "No noise", body: "Updates only, and not many of them.", icon: "shield" },
 ]

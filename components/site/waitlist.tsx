@@ -22,8 +22,7 @@ export default function Waitlist() {
             <span className="italic text-iris-soft">the build.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-mist">
-            Join the waitlist and be first to know when the Kickstarter opens, with launch pricing
-            from {SITE.kickstarterPrice}.
+            Join the waitlist and be first to know when the Kickstarter opens. {SITE.priceLine}
           </p>
         </Reveal>
 

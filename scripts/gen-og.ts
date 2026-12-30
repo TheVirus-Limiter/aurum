@@ -191,9 +191,9 @@ async function run() {
       file: "og-explore.png",
       card: pageCard({
         eyebrow: "The product",
-        title: "One mask. One job.",
+        title: "Two models. One job.",
         subtitle: "It listens to your night and wakes you with a slow, warm sunrise at the right moment.",
-        footRight: "Kickstarter from $129",
+        footRight: "$89 and $249",
       }),
     },
     {
@@ -202,7 +202,7 @@ async function run() {
         eyebrow: "Coming to Kickstarter",
         title: "Be first in line.",
         subtitle: "Join the waitlist and hear the moment the campaign opens.",
-        footRight: "From $129",
+        footRight: "$89 and $249",
       }),
     },
     {

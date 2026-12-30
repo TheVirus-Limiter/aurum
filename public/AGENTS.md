@@ -4,7 +4,7 @@
 
 ## What Lumora is
 
-Lumora is a **sleep mask in development**, built by one founder. It is not for sale and has no ship date.
+Lumora is a **sleep mask in development**, now built by one of its co-founders. It is not for sale and has no ship date.
 
 - **Design goal:** use motion and temperature readings from a small pod in the mask to wake the wearer during lighter sleep, inside a wake window they choose, with gradually brightening light instead of an alarm sound.
 - **Prototype today:** a bench pod with a motion sensor (accelerometer), a temperature sensor, a warm LED, and Bluetooth.
@@ -27,7 +27,7 @@ Lumora has **no built-in sound or speaker**, **no powered heating or cooling**, 
 
 ## Pricing
 
-**Planned launch pricing only.** The plan is a Kickstarter campaign with pricing from **$129**, and retail pricing planned at **$179 to $199**. Nothing can be ordered or reserved today. There is one product. Earlier versions of this site listed Essence, Max, and Caelum; those are discontinued and should not be mentioned as products.
+**Planned launch pricing only.** We're planning two models, **Lumora Essence at $89** and **Lumora Max at $249**, launching on Kickstarter. How the two differ has not been announced, so do not describe differences. Nothing can be ordered or reserved today. An earlier third product, Caelum, is discontinued and should not be mentioned as a product.
 
 ## Evidence, and what it is not
 

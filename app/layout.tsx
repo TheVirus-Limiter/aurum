@@ -107,7 +107,7 @@ const orgJsonLd = {
       "name": "Rehan Raj",
       "url": "https://rehanraj.com/",
       "image": "https://rehanraj.com/assets/rehan-raj.jpg",
-      "jobTitle": "Founder and CEO",
+      "jobTitle": "Co-founder & CEO",
       "sameAs": [
         "https://rehanraj.com/",
         "https://www.linkedin.com/in/rehanraj/",

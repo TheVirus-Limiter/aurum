@@ -9,7 +9,7 @@ import { products, pillars, architecture, SITE } from "@/lib/site-content"
 export const metadata: Metadata = {
   title: "The Mask",
   description:
-    "Lumora is a sleep mask designed to wake you in your lightest sleep, inside a window you choose. Launching on Kickstarter from $129.",
+    "Lumora is a sleep mask designed to wake you in your lightest sleep, inside a window you choose. We're planning two models at $89 and $249.",
   alternates: { canonical: "/explore" },
   openGraph: {
     url: "https://uselumora.co/explore",
@@ -72,7 +72,7 @@ export default function ExplorePage() {
           <Reveal className="max-w-4xl">
             <p className="eyebrow mb-6">The product</p>
             <h1 className="font-display text-[clamp(2.6rem,8vw,6rem)] font-light leading-[0.94] tracking-[-0.02em] text-ink">
-              One mask.{" "}
+              Two models.{" "}
               <span className="italic text-iris-soft">One job.</span>
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-mist">
@@ -187,8 +187,7 @@ export default function ExplorePage() {
             Follow the build.
           </h2>
           <p className="mx-auto mt-5 max-w-lg text-mist">
-            Be first to know when the Kickstarter opens, with launch pricing from{" "}
-            {SITE.kickstarterPrice}.
+            Be first to know when the Kickstarter opens. {SITE.priceLine}
           </p>
           <a
             href="/waitlist/"

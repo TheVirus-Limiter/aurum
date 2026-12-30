@@ -35,7 +35,7 @@ function ProductCard({ product }: { product: Product }) {
           {product.tag}
         </span>
         <span className="text-right">
-          <span className="block text-[10px] uppercase tracking-[0.14em] text-faint">Kickstarter from</span>
+          <span className="block text-[10px] uppercase tracking-[0.14em] text-faint">Two models</span>
           <span className="font-display text-lg text-ink">{product.price}</span>
         </span>
       </div>
@@ -64,12 +64,12 @@ export default function CollectionGallery() {
         <Reveal className="max-w-2xl">
           <p className="eyebrow mb-4">The product</p>
           <h2 className="font-display text-[clamp(2.2rem,5.5vw,4rem)] font-light leading-[1.02] tracking-tight text-ink">
-            One mask.
+            One idea.
             <br />
-            <span className="italic text-iris-soft">Nothing to choose between.</span>
+            <span className="italic text-iris-soft">Two models.</span>
           </h2>
           <p className="mt-5 text-mist">
-            No tiers, no upsell. One mask, built around a single idea. Currently in prototype.
+            We're planning two models at $89 and $249. Currently in prototype.
           </p>
         </Reveal>
 
